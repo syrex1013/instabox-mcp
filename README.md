@@ -199,4 +199,10 @@ npm run inspect   # open the server in the MCP Inspector
 
 <!-- GitAds-Verify: ABA653CBBBE1FE3FA29298C4A411A1BA -->
 
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=syrex1013%2Finstabox-mcp%40github&report=1)](https://gitads.dev/v1/ad-track?source=syrex1013%2Finstabox-mcp%40github)
+
+[![Report](https://gitads.dev/report-ad-flag.svg)](https://gitads.dev/report-ad?source=syrex1013%2Finstabox-mcp%40github "Report this sponsored post")
+
+
+
 [![M8ven Verified](https://m8ven.ai/badge/mcp/syrex1013-instabox-mcp-d6fexi?variant=verified&v=efcd8d2bae178c4b675b9f460fcfc073)](https://m8ven.ai/mcp/syrex1013-instabox-mcp-d6fexi?s=readme)
